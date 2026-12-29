@@ -3,6 +3,17 @@
   "registryVersion": 2,
   "plugins": [
     {
+      "id": "active-toggler",
+      "name": "Active-Toggler",
+      "description": "Top-bar 'Only IDLE' toggle that minimizes active/working harnesses so only harnesses awaiting your input remain open; untoggle to restore all as before.",
+      "repo": "gladimdim/super-desktop-active-toggler",
+      "tags": ["agents", "productivity"],
+      "author": "gladimdim",
+      "api": 1,
+      "minHost": "1.6.0",
+      "slots": ["settings.page", "toolbar.item"]
+    },
+    {
       "id": "focus-timer",
       "name": "Focus timer",
       "description": "A countdown timer in the top bar: click to start one (5, 15, 25 min or your own, with a label), right-click for finished timers. When one ends it notifies, plays an alarm and flashes.",
@@ -44,7 +55,7 @@
       "author": "gladimdim",
       "api": 1,
       "minHost": "1.6.0",
-      "slots": ["panel", "toolbar.item"]
+      "slots": ["card", "toolbar.item"]
     }
   ]
 }
