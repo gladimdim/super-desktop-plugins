@@ -5,7 +5,7 @@
     {
       "id": "active-toggler",
       "name": "Active-Toggler",
-      "description": "Top-bar ALL / IDLE view toggle: shows 'ALL' normally and 'IDLE' when active/working harnesses are minimized so only harnesses awaiting input stay open.",
+      "description": "Top-bar ALL / IDLE view toggle showing live terminal counts ('ALL 5' when showing all, 'IDLE 3/5' when active/working harnesses are minimized).",
       "repo": "gladimdim/super-desktop-active-toggler",
       "tags": [
         "agents",
