@@ -5,7 +5,7 @@
     {
       "id": "active-toggler",
       "name": "Active-Toggler",
-      "description": "Top-bar 'Only IDLE' toggle that minimizes active/working harnesses so only harnesses awaiting your input remain open; untoggle to restore all as before.",
+      "description": "Top-bar 'IDLE' toggle that minimizes active/working harnesses so only harnesses awaiting your input remain open; untoggle to restore all as before.",
       "repo": "gladimdim/super-desktop-active-toggler",
       "tags": ["agents", "productivity"],
       "author": "gladimdim",
