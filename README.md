@@ -8,6 +8,7 @@ people, and SUPER DESKTOP itself, can find them.
 | --- | --- | --- |
 | [Active-Toggler](https://github.com/gladimdim/super-desktop-active-toggler) | Top-bar ALL / IDLE view toggle showing live terminal counts ('ALL 5' when showing all, 'IDLE 3/5' when active/working harnesses are minimized). | 1.6.0 |
 | [Agents button](https://github.com/gladimdim/super-desktop-harness-single-button) | One top-bar button that opens a list of the agents turned on in Settings, each with its icon and name; click one to open a new card for it. | 1.5.0 |
+| [CPU Usage](https://github.com/gladimdim/super-desktop-cpu-usage) | Diablo II-style glowing CPU vessel in the top bar with a bold load label (28%) and a live per-core, clock, thermal & process popup. | 1.6.0 |
 | [Focus timer](https://github.com/gladimdim/super-desktop-focus-timer) | A countdown timer in the top bar: click to start one (5, 15, 25 min or your own, with a label), right-click for finished timers. When one ends it notifies, plays an alarm and flashes. | 1.6.0 |
 | [Reminder](https://github.com/gladimdim/super-desktop-reminder) | A bell in the top bar: click it to add a reminder, right-click it to see and remove them. When one is due it notifies, plays a ding-dong and the bell shakes. | 1.6.0 |
 | [ShowRam](https://github.com/gladimdim/super-desktop-showram) | Diablo II-style glowing RAM vessel in the top bar with a bold usage label (24Gb) and a live memory & process breakdown popup. | 1.6.0 |
