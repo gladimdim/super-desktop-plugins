@@ -47,6 +47,17 @@
       "slots": ["popup", "toolbar.item"]
     },
     {
+      "id": "showram",
+      "name": "ShowRam",
+      "description": "Diablo II-style glowing RAM vessel in the top bar with a bold usage label (24Gb) and a live memory & process breakdown popup.",
+      "repo": "gladimdim/super-desktop-showram",
+      "tags": ["system", "monitoring"],
+      "author": "gladimdim",
+      "api": 1,
+      "minHost": "1.6.0",
+      "slots": ["popup", "settings.page", "toolbar.item"]
+    },
+    {
       "id": "tictactoe",
       "name": "TicTacToe",
       "description": "A tic-tac-toe game that stays on the desktop: a big board with the score beside it, against the computer or a friend. A # in the top bar brings the panel back.",
