@@ -55,6 +55,24 @@
       ]
     },
     {
+      "id": "gpu-usage",
+      "name": "GPU Usage",
+      "description": "Diablo II-style glowing multi-GPU vessel in the top bar with live load, VRAM, thermal, engine & process breakdown popup.",
+      "repo": "gladimdim/super-desktop-gpu-usage",
+      "tags": [
+        "system",
+        "monitoring"
+      ],
+      "author": "gladimdim",
+      "api": 1,
+      "minHost": "1.6.0",
+      "slots": [
+        "popup",
+        "settings.page",
+        "toolbar.item"
+      ]
+    },
+    {
       "id": "harness-single-button",
       "name": "Agents button",
       "description": "One top-bar button that opens a list of the agents turned on in Settings, each with its icon and name; click one to open a new card for it.",
